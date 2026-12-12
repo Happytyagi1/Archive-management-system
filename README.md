@@ -4,7 +4,7 @@ A file archiver written in C/C++ for Windows. It packs files and whole folders i
 
 This was a team project. The original repository is [Tree872/Archive-management-system](https://github.com/Tree872/Archive-management-system). My part was the console tree view that prints an archive's contents as a folder tree (see [My contribution](#my-contribution)).
 
-![C++](https://img.shields.io/badge/C%2B%2B-17-00599C?logo=cplusplus&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?logo=cplusplus&logoColor=white)
 ![Windows](https://img.shields.io/badge/Platform-Windows-0078D6?logo=windows&logoColor=white)
 ![Visual Studio](https://img.shields.io/badge/Visual%20Studio-2022-5C2D91?logo=visualstudio&logoColor=white)
 
@@ -73,7 +73,7 @@ This code is on the `patch-1`, `patch-2` and `patch-3` branches (`ConsoleIO.cpp`
 
 ## Tech stack
 
-- C / C++17
+- C / C++
 - Win32 API for walking folders
 - C++ STL (`unordered_map`, `queue`) in the compressor
 - Visual Studio 2022 (MSVC v143), x86 and x64 builds
